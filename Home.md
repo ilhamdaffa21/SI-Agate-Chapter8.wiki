@@ -146,6 +146,7 @@ Karena Firebase sudah didesain untuk digunakan pada aplikasi mobile dan juga pen
 ## 4. 1. _Class Diagram_
 ![clssdgrm](https://github.com/ilhamdaffa21/SI-Agate-Chapter8/blob/main/wikiimages/UMKMpng.png)
 ## 4. 2. _Activity Diagram_
+![actdrg](https://github.com/ilhamdaffa21/SI-Agate-Chapter8/blob/main/wikiimages/ACTDRG.png)
 # 5. _Administrative Data_
 ## 5. 1. _Firebase_
 send email to [me](ahuhi@gmail.com) for information
