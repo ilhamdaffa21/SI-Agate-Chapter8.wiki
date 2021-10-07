@@ -144,6 +144,7 @@ Progress game akan dikirim ke Cloud Storage Amazon S3 Bucket
 Karena Firebase sudah didesain untuk digunakan pada aplikasi mobile dan juga pengerjaannya cukup simpel, maka Firebase dipilih sebagai tempat Cloud Storage untuk game Incremental Game.
 # 4. _Technical Design_
 ## 4. 1. _Class Diagram_
+
 ## 4. 2. _Activity Diagram_
 # 5. _Administrative Data_
 ## 5. 1. _Firebase_
